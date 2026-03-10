@@ -1,3 +1,4 @@
+#include "cl_fix_compat.h"
 /*
  *  CLRadeonExtender - Unofficial OpenCL Radeon Extensions Library
  *  Copyright (C) 2014-2018 Mateusz Szpakowski
